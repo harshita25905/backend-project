@@ -3,7 +3,7 @@ const mongoose = require("mongoose");
 require("dotenv").config();
 
 const connectDB = require("./config/db");
-const bookRoutes = require("./routes/bookRoutes");
+const bookRoutes = require("./routes/bookroutes");
 
 const app = express();
 
